@@ -20,6 +20,12 @@ author_profile: true
 
 ## Working Papers
 
+- **["AI and the Distribution of Prosperity: A Unified Framework for Understanding How Technology Shapes Inequality"](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7837419)**
+    - With [Seyed Hosseini](https://sites.google.com/view/mahdi-hosseini/home), [Ben Moll](https://benjaminmoll.com/), and [Alex Imas](https://www.aleximas.com/)
+    - *Coverage:* [The Washington Post](https://www.washingtonpost.com/technology/2026/08/20/ai-is-increasing-inequality-economists-hedge-fund-leaders-warn/)
+
+<div style="height: 3px;"></div>
+
 - **["Generative AI and Occupational Entry Barriers: The Labor-Supply Channel of Technological Change"](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6059674)** 
     -  With [Seyed Hosseini](https://sites.google.com/view/mahdi-hosseini/home)
     - *Presentations:* IESE's 2026 Economics of AI Conference; HKU's 2nd Asian Conference on Organizational Economics; AI, Health & Well-Being Conference; Southern Economic Association's 96th Annual Meeting; 2027 American Economic Association Meetings
@@ -56,9 +62,6 @@ Seminar; U-Chicago's AI in the Workplace Conference; Columbia Business School's 
 
 <div style="height: 2px;"></div>
 
-- **"AI and the Distribution of Prosperity: A Unified Framework for Understanding How Technology Shapes Inequality"**
-    - With [Seyed Hosseini](https://sites.google.com/view/mahdi-hosseini/home), [Ben Moll](https://benjaminmoll.com/), and [Alex Imas](https://www.aleximas.com/)
-    - *Coverage:* [The Washington Post](https://www.washingtonpost.com/technology/2026/08/20/ai-is-increasing-inequality-economists-hedge-fund-leaders-warn/)
 <br>
 
 ## Policy Papers
