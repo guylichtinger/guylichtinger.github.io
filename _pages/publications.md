@@ -23,12 +23,6 @@ author_profile: true
 - **["AI and the Distribution of Prosperity: A Unified Framework for Understanding How Technology Shapes Inequality"](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7837419)**
     - With [Seyed Hosseini](https://sites.google.com/view/mahdi-hosseini/home), [Ben Moll](https://benjaminmoll.com/), and [Alex Imas](https://www.aleximas.com/)
     - *Coverage:* [The Washington Post](https://www.washingtonpost.com/technology/2026/08/20/ai-is-increasing-inequality-economists-hedge-fund-leaders-warn/)
-
-<div style="height: 3px;"></div>
-
-- **["Generative AI and Occupational Entry Barriers: The Labor-Supply Channel of Technological Change"](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6059674)** 
-    -  With [Seyed Hosseini](https://sites.google.com/view/mahdi-hosseini/home)
-    - *Presentations:* IESE's 2026 Economics of AI Conference; HKU's 2nd Asian Conference on Organizational Economics; AI, Health & Well-Being Conference; Southern Economic Association's 96th Annual Meeting; 2027 American Economic Association Meetings
  
 <div style="height: 3px;"></div>
 
@@ -38,6 +32,12 @@ author_profile: true
     - *Presentations:* [Stanford Digital Economy Lab](https://digitaleconomy.stanford.edu/event/seyed-m-hosseini-and-guy-lichtinger-generative-ai-as-seniority-biased-technological-change-evidence-from-u-s-resume-and-job-posting-data/); [Luohan Academy Frontier Dialogue](https://www.luohanacademy.com/en//frdue/1109/); Boston Fed; Hebrew University's Departmental Seminar; Tel Aviv University's Applied Economics
 Seminar; U-Chicago's AI in the Workplace Conference; Columbia Business School's MAD Conference; Revelio Labs' Research Seminar; Southern Economic Association's 96th Annual Meeting
   - Revise and Resubmit, Journal of Labor Economics
+
+<div style="height: 3px;"></div>
+
+- **["Generative AI and Occupational Entry Barriers: The Labor-Supply Channel of Technological Change"](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6059674)** 
+    -  With [Seyed Hosseini](https://sites.google.com/view/mahdi-hosseini/home)
+    - *Presentations:* IESE's 2026 Economics of AI Conference; HKU's 2nd Asian Conference on Organizational Economics; AI, Health & Well-Being Conference; Southern Economic Association's 96th Annual Meeting; 2027 American Economic Association Meetings
 
 
 <div style="height: 3px;"></div>
